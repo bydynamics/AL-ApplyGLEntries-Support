@@ -1,16 +1,7 @@
-### Apply G/L Entries
-Apply G/L Entries adds the ability to apply and unapply general ledger entries in Microsoft Dynamics 365 Business Central — a capability not available in the standard product. Match debit and credit entries on the same G/L account to track which amounts are settled and which remain open, giving you real-time insight into outstanding balances at the entry level.
+# Apply G/L Entries — moved
 
-### Support & Feedback
+The user manual for Apply G/L Entries is now on the bydynamics documentation site:
 
-Have a question, found an issue, or want to suggest a new feature? We'd love to hear from you.
+**https://docs.bydynamics.com/apps/apply-gl-entries/**
 
-- **Email:** [support@bydynamics.com](mailto:support@bydynamics.com)
-- **GitHub Issues:** [AL-ApplyGLEntries-Support](https://github.com/bydynamics/AL-ApplyGLEntries-Support/issues)
-
-## Usage scenarios
-
-1. [Get Started.](Scenarios/index.md)
-
-
-
+This repository is archived and no longer maintained.
